@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+
+
+section{
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: #2c2b25;
+  align-items: center;
+  justify-content: center;
+}
+.loader{
+  height: 25px;
+  width: 25px;
+  position: relative;
+  animation: rotate 5s  infinite;
+}
+.ball{
+  position: absolute;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+.upper{
+  left: 0;
+  top: -22px;
+  background: #3eff2d;
+  animation: upper 1s linear infinite;
+}
+@keyframes upper {
+  50%{
+    top: 22px;
+  }
+  100%{
+    top: 22px;
+  }
+}
+.right{
+  right: -22px;
+  top: 0;
+  background: #be91a0;
+  animation: right 1s linear infinite;
+}
+@keyframes right {
+  50%{
+    right: 22px;
+  }
+  100%{
+    right: 22px;
+  }
+}
+.lower{
+  bottom: -22px;
+  left: 0;
+  background: #ff0000;
+  animation: lower 1s linear infinite;
+}
+@keyframes lower {
+  50%{
+    bottom: 22px;
+  }
+  100%{
+    bottom: 22px;
+  }
+}
+.left{
+  left: -22px;
+  top: 0;
+  background: #ff00d9;
+  animation: left 1s linear infinite;
+}
+@keyframes left {
+  50%{
+    left: 22px;
+  }
+  100%{
+    left: 22px;
+  }
+}
